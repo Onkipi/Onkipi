@@ -31,6 +31,8 @@ Client names are confidential. Results come from client-approved or synthetic te
 | IT incident response | Energy, USA | 11-use-case proof of concept |
 | Secure research-data environment on AWS | Life sciences, USA | In build |
 
+📄 **Read more:** [four anonymised case studies](https://github.com/Onkipi/ai-case-studies) from this work.
+
 **Before that:** in 2025, for a $1B+ retailer, I designed the agentic AI platform and owned the governance framework that approved it. Hallucinations fell 44%, and external GDPR and SOX audits passed with zero major findings.
 
 ## Open source
