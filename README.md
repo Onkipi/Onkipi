@@ -1,92 +1,58 @@
- Hi, I'm Vijay 
+# Hi, I'm Vijay Kashyab
 
-I **enterprise-grade AI systems** and share practical frameworks that program manages , AI engineers, and transformation leaders can use right away.
+**I build agentic AI. Then I make it auditable.**
 
-Most of my work is hands-on: production RAG pipelines, Knowledge Graph integrations, multi-agent orchestration, and the **program management discipline** to ship them at scale — across global, multi-billion-dollar enterprises.
+I'm an AI governance leader and agentic AI architect with 14+ years in governance, risk, audit and programme delivery. I design the systems, and I own the controls that let a board sign them off.
 
-I run the open-source **[Enterprise AI PM Playbook](https://github.com/Onkipi/enterprise-ai-pm-playbook)**, the repo where I share complete AI project templates, governance frameworks, agentic system designs, and real-world implementation patterns that help PMs and architects skip the noise and go straight to execution.
-
----
-
-## What I Work On
-
-- **Hybrid AI Architecture** — Vector DB (pgvector) + Knowledge Graph (Neo4j) + Agentic RAG in production
-- **AI Agents & Multi-Agent Systems** — LangChain agents, AutoGen teams, MCP-based tool integration, voice agents
-- **RAG Pipelines** — Simple chains → Advanced RAG → Hybrid Search → Agentic RAG → Graph RAG
-- **LLM Applications** — Prompt engineering, structured output, LangChain LCEL, LangSmith observability
-- **AI Automation** — n8n workflows, RPA + AI integration, end-to-end pipeline orchestration
-- **AI Governance & Observability** — RAGAS evaluation, hallucination detection, model cards, enterprise compliance (GDPR, SOC2, SOX)
-- **AI Program Management** — PMBOK-aligned AI lifecycle frameworks, risk registers, stakeholder strategy, ROI modeling
+🎬 [Watch my 3-minute film](https://vijay-kashyab.vercel.app/#film) (told by my AI avatar) · 🌐 [vijay-kashyab.vercel.app](https://vijay-kashyab.vercel.app) · 💼 [LinkedIn](https://www.linkedin.com/in/vijaykashyab)
 
 ---
 
-## About Me
+## What I work on
 
-- **Enterprise AI & Digital Transformation Leader** — architected production-grade Hybrid AI platforms across global enterprises delivering **$700M+ projected annual value**
-- **PMI Triple Certified** — PMP · PgMP · PfMP | Six Sigma Black Belt (ASQ) | CSM · CSPO · SAFe 6
-- Proven record of **44% hallucination reduction**, **41% retrieval precision improvement**, and **48% faster decision velocity** across enterprise AI deployments
-- Built and governed AI programs spanning **18 cross-regional teams**, 5 business units, 150+ initiative backlogs
-- Author of *Artificial Intelligence for Program and Project Management* — a practical guide covering LLMs, RAG, LangChain, AI Agents, n8n, and PMBOK-aligned AI project execution
-- Currently open to **AI Program Manager**, **AI Architect**, and **AI Transformation Leadership** roles
-- Connect on [LinkedIn](https://www.linkedin.com/in/vijaykashyab) or email: vijaykashyab1991@gmail.com
+- **Agentic AI:** multi-agent orchestration with LangGraph and Strands, MCP tools, human approval on decisions that matter
+- **Hybrid RAG and knowledge graphs:** pgvector, Neo4j and reranking, with cited answers
+- **AI governance:** ISO/IEC 42001, EU AI Act, NIST AI RMF, GDPR, SOX and SOC 2
+- **AI security:** OWASP LLM and Agentic AI Top 10, MITRE ATLAS, red-teaming, prompt-injection defence
+- **Evaluation and observability:** test gates, tracing and audit evidence built in from the start
 
----
+## Selected work, 2026
 
-## Tech Stack
+Client names are confidential. Results come from client-approved or synthetic test sets.
 
-**AI / LLM Frameworks**
-`LangChain` `LangGraph` `LangSmith` `AutoGen` `MCP` `LlamaIndex` `OpenAI SDK` `Anthropic SDK`
+| Project | Sector | Result |
+|---|---|---|
+| AI gateway evaluation framework | Healthcare & fintech, USA | ~97% pass on 100 of 117 cases run, ~1% overhead |
+| AI marking of construction drawings | EdTech, New Zealand | 187 of 187 automated checks passed |
+| On-premise Excel intelligence | Manufacturing, India | 46 of 50 acceptance questions passed |
+| Memory layer for an AI research assistant | Fintech, USA | 2.6 ms median recall, 34 of 34 checks passed |
+| Insurance small language model | Insurance | 1.5B-parameter model, fine-tuned on ~2.5k reviewed Q&A |
+| Booking and campaign assistant | Outdoor recreation, USA | All gaps found in 15 approved scenarios |
+| IT incident response | Energy, USA | 11-use-case proof of concept |
+| Secure research-data environment on AWS | Life sciences, USA | In build |
 
-**LLMs**
-`GPT-4o` `GPT-4o-mini` `Claude 3.5 Sonnet` `Gemini 1.5 Pro` `Llama 3` `Mistral`
+**Before that:** in 2025, for a $1B+ retailer, I designed the agentic AI platform and owned the governance framework that approved it. Hallucinations fell 44%, and external GDPR and SOX audits passed with zero major findings.
 
-**Vector & Graph Databases**
-`pgvector` `Neo4j` `ChromaDB` `Pinecone` `FAISS` `Graphiti`
+## Open source
 
-**Infrastructure & Deployment**
-`FastAPI` `Kubernetes` `Docker` `AWS ECS` `Azure OpenAI` `Streamlit`
+- [Geopolitical Intelligence Platform](https://github.com/Onkipi/gip-v2): risk dashboard with a live map, Monte Carlo predictions and what-if scenarios
+- [AgentOS](https://github.com/Onkipi/AgentOS): a platform to build, launch and supervise AI agents, with safety controls and cost tracking
+- [Fraud Detection Control Plane](https://github.com/Onkipi/Fraud-Detection-system): prototype for transaction scoring, case review and analyst decisions
+- [Enterprise AI PM Playbook](https://github.com/Onkipi/Enterprise_AI_PM_Playbook): an AI project lifecycle and risk register, with small Python tools for ROI, risk scoring and project charters
 
-**AI Evaluation & Observability**
-`RAGAS` `LangSmith` `Prometheus` `Grafana` `Power BI`
+## Books
 
-**Automation**
-`n8n` `Automation Anywhere` `UiPath` `PyAutoGUI`
+- *The AI Governance Operator's Handbook* (ISBN 978-93-5912-261-8)
+- *From Boardroom to AI Engine* (ISBN 978-93-5895-510-1)
 
-**Project Management**
-`Jira` `Asana` `MS Project` `Power BI` `Visio`
+## Certifications
 
----
+PgMP · PfMP · SAFe 6 · CSM · Six Sigma Black Belt · Claude Certified Architect – Foundations · Azure Administrator (AZ-104)
 
-##  Featured Projects
+## Tools
 
-| Project | Industry | AI Stack | Key Result |
-|---|---|---|---|
-| Global Hybrid AI Platform | Aviation Sector | pgvector + Neo4j + Agentic RAG |
-| CRM Intelligence — L2O | Telecom | Hybrid RAG + Streamlit Copilot | 46% manual effort reduction |
-| Fraud Detection AI | Financial Services | Knowledge Graph + Vector DB | 27% fraud loss reduction |
-| HR Skills Graph | Workforce Planning | Neo4j + Predictive ML | 81% attrition prediction accuracy |
-| Document Intelligence | Government | Advanced RAG + Compliance Agent | 40 days → 6 hours review time |
-| Multi-Agent Supply Chain | Logistics | AutoGen + Neo4j | $34M overstock reduction |
-| AI Observability Platform | Enterprise Tech | LangSmith + RAGAS | <4hr drift detection |
-| Voice AI Agent | Telecom Field Ops | Whisper + RAG + TTS | $4.2M annual productivity gain |
-| BCP Intelligence System | Risk Management | RAG + Knowledge Graph | 40 min → 3 min incident lookup |
-| AI PMO Transformation | Consulting | Full Stack AI + PMBOK | 45% → 80% on-time delivery |
+LangGraph · Strands Agents · LangChain · Amazon Bedrock · Azure OpenAI · Ollama · Neo4j · pgvector · LanceDB · RAGAS · LangSmith · OpenTelemetry · FastAPI · Docker · Kubernetes · Terraform
 
 ---
 
-##  GitHub Stats
-
-![Vijay's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Onkipi&show_icons=true&theme=tokyonight&hide_border=true&count_private=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Onkipi&layout=compact&theme=tokyonight&hide_border=true)
-
----
-
-##  Let's Connect
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-vijaykashyab-0077B5?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/vijaykashyab)
-[![Email](https://img.shields.io/badge/Email-vijaykashyab1991@gmail.com-D14836?style=for-the-badge&logo=gmail)](mailto:vijaykashyab1991@gmail.com)
-
-
----
-
-*"The best AI projects are not the ones with the most sophisticated models. They are the ones where the right architecture meets disciplined execution and earns stakeholder trust."*
+Let's talk: [LinkedIn](https://www.linkedin.com/in/vijaykashyab) or vijaykashyab1991@gmail.com
